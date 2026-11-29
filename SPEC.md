@@ -21,7 +21,7 @@ few files, rules, tools and dependencies as possible, and nothing "just in case"
 
 ## Decisions
 
-- 2026-11-29: this spec is `SPEC.md` in its own private repository, `pxhq/pxde`.
+- 2026-11-29: this spec is `SPEC.md` in its own repository, `pxhq/pxde`.
 - 2026-11-29: convergence is the long-term goal (computer, tablet, phone). v1
   ships for computers only and makes no choice that blocks touch. Not settled:
   convergence may be dropped altogether, along with the Niri lead, for a more
