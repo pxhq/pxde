@@ -1,0 +1,24 @@
+# pxDE specification
+
+pxDE is the desktop of [pxOS](https://github.com/pxhq/pxos).
+
+## Principle
+
+KISS, for the method and the product: the simplest option is the default, with as
+few files, rules, tools and dependencies as possible, and nothing "just in case".
+
+## Fixed
+
+- Displayed as `pxDE`, written `pxde` in code. Never a binary or package named `px`.
+- GitHub organization `pxhq`. CI runs there for now, later on a self-hosted Forgejo.
+- Nothing is forked. License: AGPL-3.0-or-later.
+- Built with Quickshell.
+- Design is the central part of pxDE, and will be iterated on:
+  - inspired by Adwaita (color roles, accents, contrast);
+  - square corners;
+  - Qt only (no GTK, no libadwaita);
+  - named design tokens, never hardcoded values.
+
+## Decisions
+
+- 2026-11-29: this spec is `SPEC.md` in its own private repository, `pxhq/pxde`.
