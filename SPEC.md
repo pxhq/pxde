@@ -33,3 +33,5 @@ few files, rules, tools and dependencies as possible, and nothing "just in case"
   password and LUKS passphrase at once (see the pxOS specification).
 - 2026-11-29: the settings window sits in Niri's scrolling strip like any other
   window, never floating, no exception.
+- 2026-11-29: the settings are a single application, one file per page, with a
+  fixed list of pages and no plugin system.
