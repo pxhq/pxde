@@ -38,3 +38,5 @@ few files, rules, tools and dependencies as possible, and nothing "just in case"
 - 2026-11-29: pxDE keeps its own settings in a single JSON file in
   `~/.config/pxde/`. A setting that another component already stores is never
   copied there.
+- 2026-11-29: settings pages are written by hand in QML with a few shared
+  components, not generated from a description.
