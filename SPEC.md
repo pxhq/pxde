@@ -28,3 +28,4 @@ few files, rules, tools and dependencies as possible, and nothing "just in case"
   traditional desktop.
 - 2026-11-29: windows are arranged in scrolling columns, as in Niri. To be
   confirmed by actual use.
+- 2026-11-29: the compositor is Niri.
