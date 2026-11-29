@@ -26,3 +26,5 @@ few files, rules, tools and dependencies as possible, and nothing "just in case"
   ships for computers only and makes no choice that blocks touch. Not settled:
   convergence may be dropped altogether, along with the Niri lead, for a more
   traditional desktop.
+- 2026-11-29: windows are arranged in scrolling columns, as in Niri. To be
+  confirmed by actual use.
