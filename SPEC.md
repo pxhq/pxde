@@ -40,3 +40,5 @@ few files, rules, tools and dependencies as possible, and nothing "just in case"
   copied there.
 - 2026-11-29: settings pages are written by hand in QML with a few shared
   components, not generated from a description.
+- 2026-11-29: development happens in public: the `pxde` repository is public
+  (replacing the private one).
