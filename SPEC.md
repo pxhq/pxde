@@ -42,3 +42,5 @@ few files, rules, tools and dependencies as possible, and nothing "just in case"
   components, not generated from a description.
 - 2026-11-29: development happens in public: the `pxde` repository is public
   (replacing the private one).
+- 2026-11-29: when a system update is waiting for a reboot, pxDE shows a discreet
+  "update ready" indicator. It never interrupts the user or forces a reboot.
