@@ -31,3 +31,5 @@ few files, rules, tools and dependencies as possible, and nothing "just in case"
 - 2026-11-29: the compositor is Niri.
 - 2026-11-29: the first page of the settings changes the password: account
   password and LUKS passphrase at once (see the pxOS specification).
+- 2026-11-29: the settings window sits in Niri's scrolling strip like any other
+  window, never floating, no exception.
