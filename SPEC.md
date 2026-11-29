@@ -35,3 +35,6 @@ few files, rules, tools and dependencies as possible, and nothing "just in case"
   window, never floating, no exception.
 - 2026-11-29: the settings are a single application, one file per page, with a
   fixed list of pages and no plugin system.
+- 2026-11-29: pxDE keeps its own settings in a single JSON file in
+  `~/.config/pxde/`. A setting that another component already stores is never
+  copied there.
