@@ -46,9 +46,10 @@ few files, rules, tools and dependencies as possible, and nothing "just in case"
   "update ready" indicator. It never interrupts the user or forces a reboot.
 - 2026-11-30: pxOS ships at least a terminal, a web browser, a file manager and
   VLC; the full list and the other choices are still open.
-- 2026-11-30: the web browser is Waterfox, as published on Flathub (no fork of our
-  own), with pxOS settings and custom CSS (to be tested). It replaces Firefox, the
-  first choice that day. It uses GTK, so it is an exception to "Qt only".
+- 2026-11-30: the web browser is Firefox, the official Flathub Flatpak (no fork),
+  with pxOS settings and custom CSS (to be tested). It uses GTK, so it is an
+  exception to "Qt only". Waterfox was considered and dropped the same day: its
+  Flatpak has no place for system-provided settings.
 - 2026-11-30: applications are KDE/Qt ones, themed with Union, provided that a VM
   test confirms it (Niri, square corners, Dolphin, Konsole, VLC and a Flatpak
   application).
