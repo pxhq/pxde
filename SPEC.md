@@ -44,7 +44,7 @@ few files, rules, tools and dependencies as possible, and nothing "just in case"
   (replacing the private one).
 - 2026-11-29: when a system update is waiting for a reboot, pxDE shows a discreet
   "update ready" indicator. It never interrupts the user or forces a reboot.
-- 2026-11-30: pxOS ships at least a terminal, a web browser, a file manager and
+- 2026-11-30: pxOS offers at least a terminal, a web browser, a file manager and
   VLC; the full list and the other choices are still open.
 - 2026-11-30: the web browser is Firefox, the official Flathub Flatpak (no fork),
   with pxOS settings and custom CSS (to be tested). It uses GTK, so it is an
