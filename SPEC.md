@@ -59,3 +59,9 @@ few files, rules, tools and dependencies as possible, and nothing "just in case"
   Filelight and partitioning is KDE Partition Manager, all native packages.
 - 2026-11-30: GNOME applications were considered again and dropped without a test;
   pxDE stays with KDE applications.
+- 2026-11-30: application customization (Firefox, VLC) follows these rules:
+  - the install script only drops files (settings, CSS) and never modifies the
+    application;
+  - the theme has as few rules as possible: colors and corners;
+  - an automated test checks every new version of Firefox and VLC, with
+    screenshots.
