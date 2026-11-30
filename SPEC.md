@@ -57,3 +57,5 @@ few files, rules, tools and dependencies as possible, and nothing "just in case"
   gets a theme of its own (method to be found).
 - 2026-11-30: the file manager is Dolphin, the terminal is Konsole, disk usage is
   Filelight and partitioning is KDE Partition Manager, all native packages.
+- 2026-11-30: GNOME applications were considered again and dropped without a test;
+  pxDE stays with KDE applications.
