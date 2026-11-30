@@ -51,5 +51,7 @@ few files, rules, tools and dependencies as possible, and nothing "just in case"
   exception to "Qt only". Waterfox was considered and dropped the same day: its
   Flatpak has no place for system-provided settings.
 - 2026-11-30: applications are KDE/Qt ones, themed with Union, provided that a VM
-  test confirms it (Niri, square corners, Dolphin, Konsole, VLC and a Flatpak
-  application).
+  test confirms it (Niri, square corners, Dolphin, Konsole and a
+  Flatpak application).
+- 2026-11-30: the video player is VLC. Its Flathub version cannot use Union, so it
+  gets a theme of its own (method to be found).
