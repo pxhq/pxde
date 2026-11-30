@@ -55,3 +55,5 @@ few files, rules, tools and dependencies as possible, and nothing "just in case"
   Flatpak application).
 - 2026-11-30: the video player is VLC. Its Flathub version cannot use Union, so it
   gets a theme of its own (method to be found).
+- 2026-11-30: the file manager is Dolphin, the terminal is Konsole, disk usage is
+  Filelight and partitioning is KDE Partition Manager, all native packages.
