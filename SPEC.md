@@ -48,3 +48,6 @@ few files, rules, tools and dependencies as possible, and nothing "just in case"
   VLC; the full list and the other choices are still open.
 - 2026-11-30: the web browser is Firefox with custom CSS. It uses GTK, so it is an
   exception to "Qt only".
+- 2026-11-30: applications are KDE/Qt ones, themed with Union, provided that a VM
+  test confirms it (Niri, square corners, Dolphin, Konsole, VLC and a Flatpak
+  application).
