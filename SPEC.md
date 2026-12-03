@@ -2,6 +2,10 @@
 
 pxDE is the desktop of [pxOS](https://github.com/pxhq/pxos).
 
+**On hold since 2026-12-03.** Other approaches than Quickshell, KDE and Qt are
+being explored. Every point below, "Fixed" included, is suspended until this is
+settled; nothing here should be built on in the meantime.
+
 ## Principle
 
 KISS, for the method and the product: the simplest option is the default, with as
