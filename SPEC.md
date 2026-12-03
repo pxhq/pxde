@@ -24,11 +24,12 @@ few files, rules, tools and dependencies as possible, and nothing "just in case"
 - 2026-11-29: this spec is `SPEC.md` in its own repository, `pxhq/pxde`.
 - 2026-11-29: convergence is the long-term goal (computer, tablet, phone). v1
   ships for computers only and makes no choice that blocks touch. Not settled:
-  convergence may be dropped altogether, along with the Niri lead, for a more
-  traditional desktop.
+  convergence may be dropped altogether.
 - 2026-11-29: windows are arranged in scrolling columns, as in Niri. To be
   confirmed by actual use.
 - 2026-11-29: the compositor is Niri.
+- 2026-12-03: Niri is the compositor for v1, whatever happens to convergence. The
+  question is reopened only if scrolling columns do not work out in actual use.
 - 2026-11-29: the first page of the settings changes the password: account
   password and LUKS passphrase at once (see the pxOS specification).
 - 2026-11-29: the settings window sits in Niri's scrolling strip like any other
