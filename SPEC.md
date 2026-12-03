@@ -66,3 +66,6 @@ few files, rules, tools and dependencies as possible, and nothing "just in case"
   - the theme has as few rules as possible: colors and corners;
   - an automated test checks every new version of Firefox and VLC, with
     screenshots.
+- 2026-12-03: Gwenview (images), KWrite (text) and Ark (archives) are native
+  packages. PDFs open in Firefox; there is no separate PDF reader. The screenshot
+  tool is not decided (Spectacle is in doubt).
